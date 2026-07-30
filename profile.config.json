@@ -1,0 +1,98 @@
+{
+    "$schema": "./profile.schema.json",
+    "profile": {
+      "name": "Alfin Khalaj Syahruwardi",
+      "username": "alfinkhalaj7",
+      "headline": "Web Developer & UI/UX Designer",
+      "affiliation": "Independent Developer",
+      "location": "Indonesia",
+      "status": "Building / Shipping",
+      "about": [
+        "I build web applications and design user-centered interfaces, combining backend engineering with product thinking.",
+        "My work spans Laravel-based systems, applied data science, and UI/UX design grounded in structured creative methods."
+      ]
+    },
+    "research": {
+      "primary": "Web Systems",
+      "direction": "Practical full-stack products",
+      "themes": "Backend / UI-UX / Data Science",
+      "narrative": "I am interested in building reliable web systems end to end, from Laravel backends and system architecture to interfaces designed with structured creative methods like SCAMPER, supported by applied machine learning where it adds real value."
+    },
+    "focus": [
+      {
+        "name": "Web Development",
+        "description": "Building backend systems and admin panels with PHP, Laravel, and Filament."
+      },
+      {
+        "name": "UI/UX Design",
+        "description": "Designing interfaces and brand identities using structured creative methods."
+      },
+      {
+        "name": "Data Science",
+        "description": "Applying machine learning models to solve practical classification problems."
+      }
+    ],
+    "projects": [
+      {
+        "name": "MPPL",
+        "url": "https://github.com/alfinkhalaj7/mppl",
+        "homepage": "",
+        "focus": "Project management platform",
+        "summary": "A system built for planning, tracking, and managing software project workflows.",
+        "heroLabel": "Primary build"
+      },
+      {
+        "name": "PAUD Nuruzzulam",
+        "url": "https://github.com/alfinkhalaj7/paud-nuruzzulam",
+        "homepage": "",
+        "focus": "School information system",
+        "summary": "A web platform for managing early childhood education school information and data.",
+        "heroLabel": "Active system"
+      },
+      {
+        "name": "Pixfin",
+        "url": "https://github.com/alfinkhalaj7/pixfin",
+        "homepage": "",
+        "focus": "Product / design build",
+        "summary": "A product combining design and development to deliver a focused user experience.",
+        "heroLabel": "Design build"
+      },
+      {
+        "name": "Profile Alfin",
+        "url": "https://github.com/alfinkhalaj7/profile-alfin",
+        "homepage": "",
+        "focus": "Personal portfolio",
+        "summary": "A personal portfolio site showcasing projects, skills, and design work.",
+        "heroLabel": "Portfolio"
+      }
+    ],
+    "techStack": [
+      "PHP",
+      "Laravel",
+      "Filament",
+      "Docker",
+      "PlantUML",
+      "XGBoost",
+      "Random Forest",
+      "Naive Bayes",
+      "Brand Design",
+      "UI/UX (SCAMPER)"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "value": "alfinkhalaj7",
+        "url": "https://github.com/alfinkhalaj7",
+        "logo": "github",
+        "color": "0B1220"
+      }
+    ],
+    "activity": {
+      "enabled": true,
+      "limit": 6
+    },
+    "appearance": {
+      "palette": "signal"
+    },
+    "footer": "Building practical systems, from backend to interface."
+  }
